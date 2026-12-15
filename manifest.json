@@ -1,0 +1,26 @@
+{
+  "name": "Github-Profile",
+  "short_name": "Github-Profi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#151a26",
+  "theme_color": "#151a26",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "Contributions",
+  "id": "./",
+  "lang": "en"
+}
